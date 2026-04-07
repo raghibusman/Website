@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website</title>
+    <Style>
+        * {
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            background-color: hwb(211 0% 0%);
+            height: 50px;
+            justify-content: space-between;
+        }
+
+        ul {
+            display: flex;
+            list-style: none;
+            margin: 30px;
+        }
+
+        li {
+
+            margin: 20px;
+            list-style: none;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+
+        }
+        a:hover{
+             color: red;
+        }
+        a{
+               transition: all 0.5s ease-in-out;
+        }
+        #my{
+            color: white;
+            padding: 20px;
+        }
+
+        #twodiv {
+            margin: 15px;
+            width: 50%;
+            padding: 10px;
+
+        }
+
+        #divthree {
+            margin: 15px;
+            width: 50%;
+            padding: 10px;
+            border-radius: 10px;
+            background-color: rgba(168, 168, 168, 0.6);
+        }
+
+        #pdiv {
+            display: flex;
+        }
+
+        footer {
+            text-align: center;
+            border: solid 1px black;
+            background-color: hwb(211 0% 0%);
+            height: 50px;
+            justify-content: center;
+            display: flex;
+            padding-top: 18px;
+        }
+
+
+        input {
+            width: 600px;
+            height: 40px;
+        }
+
+        textarea {
+            width: 600px;
+        }
+
+        button {
+            width: 600px;
+            background-color:hwb(211 0% 0%);
+            height: 30px;
+            color:white ;
+            border: none;
+        }
+        button:hover{
+            background-color: red;
+        }
+       #sdiv {
+            display: flex;
+            flex-direction: column;
+            padding-bottom: 5px;
+            align-items: center;
+            justify-content: center;
+            line-height: 40px;
+            background-color: rgb(58, 55, 55);
+            padding-top: 20px;
+            color: white;
+            height: 250px;
+        }
+
+        #pone {
+            font-size: 13px;
+        }
+
+        #hone {
+            font-size: 2.1rem;
+        }
+        #my{
+            margin:25x;
+            color: white;
+        }
+    </Style>
+</head>
+<nav>
+    <h3 id="my">
+        My website
+    </h3>
+    <ul>
+        <li><a href="Welcome page.html">Home</a></li>
+        <li><a href="Aboutus.html">About</a></li>
+        <li><a href="ourservices.html">Services</a></li>
+        <li><a href="Gallery.html">Gallery</a></li>
+        <li><a href="contactus.html">Contact</a></li>
+    </ul>
+</nav>
+  <div id="sdiv">
+        <h1 id="hone">Our Sevices</h1>
+        <p id="pone">What we offer To our clients</p>
+    </div>
+<div id="pdiv">
+    <div id="twodiv">
+        <h4>Let's Talk</h4><br>
+        <p>Have a project in mind? We'd love to hear about it. Send us a message and <br>we'll respond as soon as
+            possible. </p><br><br>
+        <p><b>📍 Adress</b></p>
+        <dt> 123 Main Street, City, Country </dt><br><br>
+        <p>📧 Email</p>
+        <P>info@mysite.com</P><br><br>
+        <p>📞 Phone</p>
+        <p>+1 234 567 890</p>
+    </div>
+    <div id="divthree">
+        <h4>Send Messsage</h4><br>
+        <label for="">Your Name</label><br><br>
+        <input type="text" placeholder="Enter Your name"><br><br>
+        <label for="">Your Email</label><br><br>
+        <input type="email" placeholder="Enter Your Email"><br><br>
+        <label for="">Subject</label><br><br>
+        <input type="text" placeholder="Enter Subject"><br><br>
+        <label for="">Message</label><br><br>
+        <textarea name="" id="" rows="4">Enter Your Message</textarea><br><br>
+        <button type="submit">Send Message </button>
+    </div>
+
+</div>
+<footer>
+    <code>&copy</code> @2026 My Simple Website. All Rights
+</footer>
+</body>
+
+</html>
